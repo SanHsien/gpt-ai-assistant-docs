@@ -41,3 +41,7 @@ npm run build
 ## 專案來源
 
 本文件站源自 [memochou1993/gpt-ai-assistant-docs](https://github.com/memochou1993/gpt-ai-assistant-docs)，並隨 SanHsien 版 GPT AI Assistant 獨立維護；原作者來源與致謝保留。
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
