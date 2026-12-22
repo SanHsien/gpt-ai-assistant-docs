@@ -1,3 +1,4 @@
+# fleet-waiver: platform -- 網站在 Linux runner 上建置後發布到 GitHub Pages，測試要跟建置同一個平台
 version: 2
 updates:
   - package-ecosystem: "npm"
