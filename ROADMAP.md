@@ -9,6 +9,8 @@
 
 2026-11-05 依賴維護：將 lock 中的 `sass-embedded`、`sass` 與對應平台套件從 `1.106.1` 更新至 `1.107.1`，處理範圍內可用更新；保留 `package.json` 的 `^1.100.0` 相容性宣告，不以提高下限或延後檢查消除提醒。
 
+2026-12-25 依賴維護：`overrides` 加入 `parse5` 8.1.1、`css-what` 8.1.0，建置、連結檢查與 18 項測試通過。`cheerio` 那條相依的 `domutils`（GHSA-67qx-9g9r-35qr、GHSA-42h4-gpjh-8xhf 等）延後：`cheerio-select` 2.1.0 與 `css-select` 4／5 不相容 4.1.x，強制換版後查詢會拋出 `adapter.isTag is not a function`（在 AIHOT 實測）。只在建置文件時處理 repo 自己的內容，外部輸入碰不到。`cheerio` 或 `cheerio-select` 支援 4.1 以上時再升。
+
 ## 近期：可以直接動手
 | 項目 | 為什麼 | 驗收方式 | 建議執行者 | 證據 |
 | --- | --- | --- | --- | --- |
