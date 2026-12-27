@@ -32,7 +32,7 @@ LINE_CHANNEL_SECRET=...
 https://your-project.vercel.app/webhook
 ```
 
-6. 開啟 **Use webhook**，關閉 LINE 官方的 Auto-reply 與 Greeting messages。
+6. 開啟 **Use webhook**，關閉 LINE 官方的 Auto-reply 與 Greeting messages。若希望服務暫時無法接收時由 LINE 重送，請在同一頻道另行開啟 **Webhook redelivery**。這個選項預設關閉，開啟後仍不保證送達。詳見 [LINE 官方重送說明](https://developers.line.biz/en/docs/messaging-api/receiving-messages/#webhook-redelivery)。
 7. 使用 **Verify** 確認 webhook 可達，再加 bot 好友實測文字對話。
 
 `LINE_CHANNEL_SECRET` 不可留空；缺少時服務會 fail closed，不接受 webhook。
